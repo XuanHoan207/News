@@ -1,0 +1,85 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f2f5;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  /* xếp theo cột (trên–dưới) */
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.left {
+  text-align: center;
+  padding: 20px;
+}
+
+.left h1 {
+  color: #1877f2;
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+
+.left p {
+  font-size: 24px; 
+  color: #1c1e21;
+}
+
+.right {
+  width: 400px;
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.right input {
+  width: 100%;
+  padding: 14px;
+  margin: 10px 0;
+  font-size: 16px;
+  border: 1px solid #ffffffef;
+  border-radius: 6px;
+  box-sizing: border-box;
+}
+
+.right button {
+  width: 100%;
+  padding: 14px;
+  font-size: 18px;
+  background-color: #1877f2;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.right button:hover {
+  background-color: #166fe5;
+}
+
+.right .link {
+  text-align: center;
+  margin: 15px 0;
+}
+
+.right .link a {
+  color: #1877f2;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.create-btn {
+  background-color: #3d063a;
+  margin-top: 20px;
+}
+
+.create-btn:hover {
+  background-color: #36a420;
+}

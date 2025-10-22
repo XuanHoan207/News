@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trang Tin Tức</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="./css/style.css" rel="stylesheet" />
+</head>
+
+<body>
+    <!-- Navbar with text -->
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="./index.html">Web tin tức</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarText"
+                aria-controls="navbarText" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon">
+
+                </span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarText">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                </ul>
+                <span class="navbar-text">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="./index.html">Trang chủ</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="./Login.html">Đăng nhập</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="./register.html">Đăng ký</a>
+                        </li>
+                    </ul>
+                </span>
+            </div>
+        </div>
+    </nav>
+    <main class="container page active" id="page-home">
+        <h1 class="mb-4 news-header">Tin mới nhất</h1>
+        <div class="row" id="news-container"></div>
+    </main>
+    <!-- card -->
+    <div class="container">
+        <div class="row card-container">
+            <div class="card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-icVeTPgOzMFzsS7-u8GaZWbCi_hFavMv6g&s"
+                    class="card-img-top" alt="Công nghệ AI">
+                <div class="card-body">
+                    <h5 class="card-title">Sự kiện công nghệ nổi bật</h5>
+                    <p class="card-text">Một sự kiện công nghệ lớn đã diễn ra với nhiều sản phẩm đột phá và công nghệ
+                        tiên tiến.</p>
+                    <a href="https://baomoi.com/ieae-2025-bua-tiec-cong-nghe-don-dau-ky-nguyen-smart-home-viet-c53445417.epi"
+                        class="btn btn-primary">Xem chi tiết</a>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                    class="card-img-top" alt="Du lịch">
+                <div class="card-body">
+                    <h5 class="card-title">Khám phá du lịch năm 2025</h5>
+                    <p class="card-text">Những điểm đến tuyệt vời và xu hướng du lịch mới nhất cho năm 2025 đang chờ đợi
+                        bạn khám phá.</p>
+                    <a href="https://doanhnhansaigon.vn/du-lich-viet-nam-2025-khang-dinh-vi-the-quoc-te-321947.html"
+                        class="btn btn-primary">Xem chi tiết</a>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1431324155629-1a6deb1dec8d?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                    class="card-img-top" alt="Bóng đá">
+                <div class="card-body">
+                    <h5 class="card-title">Bóng đá Việt Nam: Cơ hội vô địch SEA Games</h5>
+                    <p class="card-text">Đội tuyển U23 Việt Nam đang chuẩn bị cho giải đấu SEA Games với quyết tâm giành
+                        huy chương vàng.</p>
+                    <a href="https://baomoi.com/hoi-tho-moi-cua-tuyen-viet-nam-c53436051.epi"
+                        class="btn btn-primary">Xem chi tiết</a>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1509391366360-2e959784a276?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                    class="card-img-top" alt="Năng lượng sạch">
+                <div class="card-body">
+                    <h5 class="card-title">Nghiên cứu mới về năng lượng sạch</h5>
+                    <p class="card-text">Các nhà khoa học đã phát triển công nghệ pin mặt trời hiệu suất cao, hứa hẹn
+                        cách mạng hóa năng lượng tái tạo.</p>
+                    <a href="https://baomoi.com/tag/N%C4%83ng-l%C6%B0%E1%BB%A3ng-s%E1%BA%A1ch.epi"
+                        class="btn btn-primary">Xem chi tiết</a>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                    class="card-img-top" alt="Sống xanh">
+                <div class="card-body">
+                    <h5 class="card-title">Bảo vệ môi trường: Xu hướng sống xanh</h5>
+                    <p class="card-text">Các phong trào sống xanh và bảo vệ môi trường đang lan rộng trong cộng đồng với
+                        nhiều sáng kiến thú vị.</p>
+                    <a href="https://congthuong.vn/gioi-tre-ngay-cang-chuong-song-xanh-339815.html"
+                        class="btn btn-primary">Xem chi tiết</a>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                    class="card-img-top" alt="Y tế AI">
+                <div class="card-body">
+                    <h5 class="card-title">Y tế số: Công nghệ AI trong chẩn đoán</h5>
+                    <p class="card-text">Trí tuệ nhân tạo đang được ứng dụng rộng rãi trong y tế, giúp tăng độ chính xác
+                        trong chẩn đoán bệnh.</p>
+                    <a href="https://baomoi.com/chuyen-doi-so-y-te-bien-ai-thanh-nguoi-cong-su-thong-minh-cua-thay-thuoc-c53311082.epi"
+                        class="btn btn-primary">Xem chi tiết</a>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                    class="card-img-top" alt="Lễ hội truyền thống">
+                <div class="card-body">
+                    <h5 class="card-title">Lễ hội văn hóa truyền thống năm 2025</h5>
+                    <p class="card-text">Các lễ hội văn hóa truyền thống được tổ chức rộng rãi, góp phần bảo tồn và phát
+                        huy giá trị văn hóa dân tộc.</p>
+                    <a href="https://baomoi.com/le-hoi-truyen-thong-ky-niem-157-nam-anh-hung-dan-toc-nguyen-trung-truc-hy-sinh-ban-sac-van-hoa-va-niem-tu-hao-dan-toc-c53419180.epi"
+                        class="btn btn-primary">Xem chi tiết</a>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                    class="card-img-top" alt="Chứng khoán">
+                <div class="card-body">
+                    <h5 class="card-title">Thị trường chứng khoán biến động mạnh</h5>
+                    <p class="card-text">Phân tích chi tiết về những biến động mới nhất của thị trường chứng khoán và
+                        tác động đến nền kinh tế toàn cầu.</p>
+                    <a href="https://baomoi.com/thi-truong-chung-khoan-co-bung-no-sau-thong-tin-duoc-nang-hang-c53444306.epi"
+                        class="btn btn-primary">Xem chi tiết</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <footer class="bg-body-tertiary text-center text-lg-start">
+        <!-- Copyright -->
+        <div class="text-center p-3" style="background-color: rgba(0, 0, 0, 0.05);">
+            © 2020 Copyright:
+            <a class="text-body" href="https://mdbootstrap.com/">MDBootstrap.com</a>
+        </div>
+        <!-- Copyright -->
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
